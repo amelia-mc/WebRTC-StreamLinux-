@@ -6,10 +6,10 @@
 
 **Real-time Screen Streaming from Linux to Android**
 
-[![Version](https://img.shields.io/badge/version-0.2.3--alpha-0366d6?style=flat-square)](https://github.com/MrVanguardia/streamlinux/releases/latest)
-[![Status](https://img.shields.io/badge/status-alpha-ff6b6b?style=flat-square)](https://github.com/MrVanguardia/streamlinux)
+[![Version](https://img.shields.io/badge/version-0.2.3--alpha-0366d6?style=flat-square)](https://github.com/amelia-mc/streamlinux/releases/latest)
+[![Status](https://img.shields.io/badge/status-alpha-ff6b6b?style=flat-square)](https://github.com/amelia-mc/streamlinux)
 [![License](https://img.shields.io/badge/license-MIT-28a745?style=flat-square)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Android-6f42c1?style=flat-square)](https://github.com/MrVanguardia/streamlinux)
+[![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Android-6f42c1?style=flat-square)](https://github.com/amelia-mc/streamlinux)
 
 [Download](#downloads) | [Installation](#installation) | [Usage](#usage) | [Technologies](#technologies) | [Build](#building-from-source)
 
@@ -135,10 +135,10 @@ StreamLinux is built using industry-standard open source technologies:
 
 | Platform | Package | Download |
 |----------|---------|----------|
-| Linux (Fedora/RHEL) | RPM | [streamlinux-0.2.3-1.alpha.fc43.x86_64.rpm](https://github.com/MrVanguardia/streamlinux/releases/download/v0.2.3-alpha/streamlinux-0.2.3-1.alpha.fc43.x86_64.rpm) |
-| Android | APK | [StreamLinux-0.2.3-alpha.apk](https://github.com/MrVanguardia/streamlinux/releases/download/v0.2.3-alpha/StreamLinux-0.2.3-alpha.apk) |
+| Linux (Fedora/RHEL) | RPM | [streamlinux-0.2.3-1.alpha.fc43.x86_64.rpm](https://github.com/amelia-mc/streamlinux/releases/download/v0.2.3-alpha/streamlinux-0.2.3-1.alpha.fc43.x86_64.rpm) |
+| Android | APK | [StreamLinux-0.2.3-alpha.apk](https://github.com/amelia-mc/streamlinux/releases/download/v0.2.3-alpha/StreamLinux-0.2.3-alpha.apk) |
 
-[![Download](https://img.shields.io/badge/Download-Releases-blue?style=for-the-badge&logo=github)](https://github.com/MrVanguardia/streamlinux/releases)
+[![Download](https://img.shields.io/badge/Download-Releases-blue?style=for-the-badge&logo=github)](https://github.com/amelia-mc/streamlinux/releases)
 
 **Requirements:**
 
@@ -283,60 +283,10 @@ Linux Host                              Android Client
 
 ---
 
-## ✨ Contributors
 
 <div align="center">
 
-### Thanks to these amazing people! 
-
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/MrVanguardia">
-        <img src="https://images.weserv.nl/?url=avatars.githubusercontent.com/MrVanguardia?v=4&h=100&w=100&fit=cover&mask=circle&maxage=7d" width="100" height="100"/>
-      </a>
-      <br/>
-      <b><a href="https://github.com/MrVanguardia">MrVanguardia</a></b>
-      <br/>
-      💻 Code • 🎨 Design • 📦 Packaging • 🚀 Deployment
-      <br/>
-      <i>Creator & Lead Developer</i>
-    </td>
-    <td align="center">
-      <a href="https://github.com/ST-2">
-        <img src="https://images.weserv.nl/?url=avatars.githubusercontent.com/ST-2?v=4&h=100&w=100&fit=cover&mask=circle&maxage=7d" width="100" height="100"/>
-      </a>
-      <br/>
-      <b><a href="https://github.com/ST-2">ST-2</a></b>
-      <br/>
-      🔒 Security • 🧪 Testing • 🛡️ Privacy
-      <br/>
-      <i>Security & QA Specialist</i>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-## Contributing
-
-Contributions are welcome! Please open an issue first to discuss proposed changes.
-
-If you'd like to contribute, check out our [open issues](https://github.com/MrVanguardia/streamlinux/issues) or propose a new feature.
-
----
-
-## License
-
-MIT License. See [LICENSE](LICENSE) for details.
-
----
-
-<div align="center">
-
-**StreamLinux** is an open source project by [Vanguardia Studio](https://vanguardiastudio.us)
+**StreamLinux** is an open source project by [Vanguardia Studio]
 
 <br />
 
